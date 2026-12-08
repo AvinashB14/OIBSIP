@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <section class="calculator" aria-label="Calculator">
+      <div class="display" role="region" aria-label="Calculator display" aria-live="polite">
+        <div class="display__expression" id="expression-display"></div>
+        <div class="display__current" id="current-display">0</div>
+      </div>
+
+      <div class="keypad" id="keypad">
+        <button type="button" class="btn btn--utility btn--span-two" data-action="clear" aria-label="Clear">C</button>
+        <button type="button" class="btn btn--utility" data-action="backspace" aria-label="Backspace">&#9003;</button>
+        <button type="button" class="btn btn--operator" data-operator="÷" aria-label="Divide">&divide;</button>
+
+        <button type="button" class="btn btn--number" data-number="7">7</button>
+        <button type="button" class="btn btn--number" data-number="8">8</button>
+        <button type="button" class="btn btn--number" data-number="9">9</button>
+        <button type="button" class="btn btn--operator" data-operator="×" aria-label="Multiply">&times;</button>
+
+        <button type="button" class="btn btn--number" data-number="4">4</button>
+        <button type="button" class="btn btn--number" data-number="5">5</button>
+        <button type="button" class="btn btn--number" data-number="6">6</button>
+        <button type="button" class="btn btn--operator" data-operator="−" aria-label="Subtract">&minus;</button>
+
+        <button type="button" class="btn btn--number" data-number="1">1</button>
+        <button type="button" class="btn btn--number" data-number="2">2</button>
+        <button type="button" class="btn btn--number" data-number="3">3</button>
+        <button type="button" class="btn btn--operator" data-operator="+" aria-label="Add">+</button>
+
+        <button type="button" class="btn btn--number btn--span-two" data-number="0">0</button>
+        <button type="button" class="btn btn--number" data-action="decimal" aria-label="Decimal point">.</button>
+        <button type="button" class="btn btn--equals" data-action="equals" aria-label="Equals">=</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
